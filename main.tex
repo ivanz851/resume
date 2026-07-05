@@ -1,0 +1,270 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Medium Length Professional CV
+% LaTeX Template
+% Version 2.0 (8/5/13)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Trey Hunner (http://www.treyhunner.com/)
+%
+% Important note:
+% This template requires the resume.cls file to be in the same directory as the
+% .tex file. The resume.cls file provides the resume style used for structuring the
+% document.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%   PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[20pt]{resume} % Use the custom resume.cls style
+\linespread{0.78} 
+
+\usepackage[english,russian]{babel}
+
+\usepackage{ marvosym }
+
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=blue,
+}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cmap}
+
+%\usepackage{helvet}
+%\renewcommand{\familydefault}{\sfdefault}
+
+
+\setlength{\multicolsep}{0pt} 
+\geometry{left=1.cm, top=-0.3cm, right=1.cm, bottom=1cm}
+\usepackage[most]{tcolorbox}
+\tcbset{
+	frame code={}
+	center title,
+	left=0pt,
+	right=0pt,
+	top=0pt,
+	bottom=0pt,
+	colback=gray!20,
+	colframe=white,
+	width=\dimexpr\textwidth\relax,
+	enlarge left by=-2mm,
+	boxsep=4pt,
+	arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{:\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1},\hspace{0.3mm}#2 & \textit{\small{#3}} 
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#4}} \\
+        \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#3}} \\
+        \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+% \renewcommand{\labelitemii}{$\circ$}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+
+%---- End of Packages and Functions ------
+%-------------------------------------------
+
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%-------------------------------------------
+%\name{Иван Захаров} % Your name
+\begin{document}
+\fontsize{13pt}{18pt}\selectfont
+\parbox{2.3cm}{
+\includegraphics[width=3cm,clip]{IvanZakharov.jpg}
+}\parbox{\dimexpr\linewidth-2.3cm\relax}{
+\begin{tabularx}{\linewidth}{L r}
+    \begin{center}
+        \textbf{\fontsize{18pt}{24pt}\selectfont Иван Захаров}
+      \end{center}
+    \\
+  & \href{tel:+79969799046}{phone: +7 996 979 9046}
+  \\
+  & \href{mailto: iazakharov-3@yandex.ru}{e-mail: iazakharov-3@yandex.ru}
+  \\
+  & \href{https://t.me/iazakharov_3}{telegram: \MVAt iazakharov\_3} 
+  \\
+  & \href{https://github.com/ivanz851}{GitHub: \MVAt ivanz851} 
+  \\
+  & {} 
+\end{tabularx}
+}
+
+%----------------------------------------------------------------------------------------
+%   GENERAL INFO SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Основная информация}
+    Рассматриваемая должность: middle backend-разработчик C++/Python \\
+    Занятость: 40 часов в неделю \\
+    Местоположение: Москва \\ 
+    Знание языков: английский (B2) \\
+\end{rSection}
+
+
+%----------------------------------------------------------------------------------------
+%   WORK EXPERIENCE SECTION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Опыт работы}
+    {\bf ООО \guillemotleftЯндекс.Технологии\guillemotright}, стажёр-разработчик C++/Python \hfill Февраль 2025 -- Июнь 2025 \\
+    
+    Улучшение инфраструктуры обработки и поставки данных пользовательских сессий для A/B тестов.
+
+    Наиболее важные решенные задачи:
+
+    \begin{itemize}
+        \item Реализовал семплирование и архивацию динамических таблиц с данными пользовательских поисковых сессий, что позволило освободить ~20 ПБ данных и снизить дальнейшее потребление HDD в инфраструктуре Яндекса.
+
+        \item Автоматизировал рутинные процессы копирования данных между кластерами, снизив трудозатраты и риски ошибок.
+        
+        \item Внедрил сенсоры для контроля корректности обработки таймеров в video-reducer и для контроля корректности конвертации кликов Babab в proto-формат.
+
+    \end{itemize}
+
+    Инструменты: Yandex Datacatalog, Yandex Logbroker, Yandex Monitoring, Yandex Reactor, YT
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%   TECHNICAL Skills SECTION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Навыки}
+    \begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
+    Программирование: & \textit{C++, Python}  \\
+    Инструменты: & \textit{Git, PostgreSQL, Docker}  \\ 
+    \end{tabular}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%   EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Образование}
+    {\bf НИУ Высшая школа экономики}, Москва \hfill Сентябрь 2022 -- Июнь 2026 \\
+    \item Факультет компьютерных наук, специальность \guillemotleftПрикладная математика и информатика\guillemotright \\
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%   Personal Projects
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Проекты}
+    \textbf{Telegram-бот для отслеживания обновлений контента} (Python) \hfill \href{https://github.com/ivanz851/ContentScrapperBot}{GitHub} \\
+
+    aiohttp, asyncio, FastAPI, Telethon, PostgreSQL, SQLAlchemy, Docker Compose, Poetry, Pytest
+    
+    \textbf{Сервис для бронирования номеров в отелях} (Java) \hfill \href{https://github.com/ivanz851/JavaHotelService}{GitHub} \\
+
+    Docker Compose, PostgreSQL, Apache Kafka, gRPC, Prometheus, Grafana, JUnit, Spring Test
+
+    % \textbf{Учебные проекты Академии Бэкенда Т-Банка} (Python) \hfill \href{https://github.com/ivanz851/TBank-Backend-Academy/tree/project-4-fractal-flame-generator}{GitHub} \\
+    % \href{https://github.com/ivanz851/TBank-Backend-Academy/tree/project-3-logs-analyzer}{Анализатор логов}, 
+    % \href{https://github.com/ivanz851/TBank-Backend-Academy/tree/project-4-fractal-flame-generator}{генераторы фрактального пламени},
+    % \href{https://github.com/ivanz851/TBank-Backend-Academy/tree/project-5-performance-testing}{тестирование производительности},
+    % \href{https://github.com/ivanz851/TBank-Backend-Academy/tree/project-2-maze-generators-and-solvers}{генераторы и солверы лабиринтов}
+    % \\
+    % Async IO, Poetry, Pytest, 
+
+
+    % \href{https://github.com/ivanz851/GatherRound}{Мобильное приложение для планирования совместного досуга ``GatherRound'' (Kotlin)} \\
+    % \href{https://github.com/ivanz851/maze_generators_and_solvers}{Генераторы и солверы лабиринтов (Python)} \\
+    % \href{https://github.com/ivanz851/log_analyzer}{Анализатор логов (Python)} \\
+    % \href{https://github.com/ivanz851/minesweeper_remastered}{Мобильная игра ``Сапер'' на Android (Kotlin)} \\
+    % \href{https://github.com/ivanz851/LavaShell}{Аналог shell LavaSh (C++)} \\
+    % \href{https://github.com/ivanz851/LinearAlgebra}{Реализация алгортмов линейной алгебры (C++)} \\
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%   COMPETITIVE PROGRAMMING SECTION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Спортивное программирование}
+    \href{http://neerc.ifmo.ru/school/archive/2020-2021/ru-olymp-roi-2021-standings.html}{Всероссийская олимпиада школьников по информатике, 2021} -- призер \\
+    \href{http://neerc.ifmo.ru/school/archive/2021-2022/ru-olymp-roi-2022-standings.html}{Всероссийская олимпиада школьников по информатике, 2022} -- призер \\
+    \href{https://cphof.org/standings/hashcode/2022}{Google HashCode World Finals 2022} -- 13 место (в составе команды Never Give Up) \\ 
+    CodeForces: \href{https://codeforces.com/profile/ivanz}{\underline{\textbf{ivanz}}} (max rating 2185),
+    CodeChef: \href{https://www.codechef.com/users/ivanz}{\underline{\textbf{ivanz}}} (max rating 2382)
+
+    % \mbox{}
+    % \\
+    
+    % CodeForces: \href{https://codeforces.com/profile/ivanz}{\underline{\textbf{ivanz}}}, (max rating 2185).
+    % \\
+    % CodeChef: \href{https://www.codechef.com/users/ivanz}{\underline{\textbf{ivanz}}}, (max rating 2382).
+    % \\
+    % AtCoder: \href{https://atcoder.jp/users/ivanz}{\underline{\textbf{ivanz}}}, (max rating 1813).
+    % \\
+    % TopCoder: \href{https://www.topcoder.com/members/_ivanz_/}{\underline{\textbf{\_ivanz\_}}}, (max rating 1322).
+    % \\
+\end{rSection}
+
+
+\end{document}
